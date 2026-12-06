@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/unipu-pro/praktikum-petra-tuskan/compare/v0.3.0...v0.4.0) (2026-12-06)
+
+
+### Continuous Integration
+
+* use release-please config file (VERSION.txt) ([b04f604](https://github.com/unipu-pro/praktikum-petra-tuskan/commit/b04f604b7db071ab9c6f5f9e2dd0cd51eb7a68d5))
+
 ## [0.3.0](https://github.com/unipu-pro/praktikum-petra-tuskan/compare/v0.2.0...v0.3.0) (2026-12-06)
 
 
