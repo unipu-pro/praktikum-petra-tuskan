@@ -28,8 +28,6 @@ jobs:
       - name: Release Please
         id: release
         uses: googleapis/release-please-action@v4
-        with:
-          release-type: simple
 
   # Week 6: the tag that release-please creates with GITHUB_TOKEN does not start release.yml
   # (pushes and tags made with GITHUB_TOKEN start no workflows; only its pull requests get runs,
